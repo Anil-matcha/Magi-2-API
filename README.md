@@ -1,4 +1,6 @@
-# Magi 2 API: Text, Image and Reference to Video with Native Audio (Uncensored / Spicy Notes) on Muapi
+# Magi 2.5 API & Magi 2 API: Text, Image and Reference to Video with Native Audio (Uncensored / Spicy Notes) on Muapi
+
+> **Magi 2.5 API:** Sand AI's Magi 2.5 has its own page on [MuAPI](https://muapi.ai/magi-2.5), with a companion [Magi-2.5-API](https://github.com/Anil-matcha/Magi-2.5-API) guide, [magi-2.5-mcp](https://github.com/Anil-matcha/magi-2.5-mcp), [magi-2.5-comfyui](https://github.com/Anil-matcha/magi-2.5-comfyui) and [n8n-nodes-magi25](https://github.com/Anil-matcha/n8n-nodes-magi25). The runnable examples below use the Magi 2 endpoints.
 
 An API guide and runnable examples for **Magi 2** (Sand AI's MAGI-2 Preview), the open-weights audio-video generation model, called through [Muapi](https://muapi.ai). Compare the `magi-2-text-to-video`, `magi-2-image-to-video` and `magi-2-reference-to-video` endpoints, see the request and response schemas, and copy-paste cURL, Python and JavaScript examples. Includes an honest section on what "uncensored Magi 2" and "Magi 2 spicy" actually mean for open weights versus a hosted API. This guide covers Muapi endpoints only; it does not document Sand AI's own tooling.
 
@@ -6,7 +8,7 @@ An API guide and runnable examples for **Magi 2** (Sand AI's MAGI-2 Preview), th
 
 - [MuAPI](https://muapi.ai) — Unified API for image, video, and audio generation across hundreds of AI models.
 - [Magi 2 on MuAPI](https://muapi.ai/magi-2) — Landing page for the Magi 2 API with the full endpoint catalog.
-- [Magi 2.5 on MuAPI](https://muapi.ai/magi-2.5) — Magi 2.5 waitlist page; companion repos: [Magi-2.5-API](https://github.com/Anil-matcha/Magi-2.5-API), [magi-2.5-mcp](https://github.com/Anil-matcha/magi-2.5-mcp), [n8n-nodes-magi25](https://github.com/Anil-matcha/n8n-nodes-magi25), [magi-2.5-comfyui](https://github.com/Anil-matcha/magi-2.5-comfyui).
+- [Magi 2.5 on MuAPI](https://muapi.ai/magi-2.5) — Magi 2.5 API page; companion repos: [Magi-2.5-API](https://github.com/Anil-matcha/Magi-2.5-API), [magi-2.5-mcp](https://github.com/Anil-matcha/magi-2.5-mcp), [n8n-nodes-magi25](https://github.com/Anil-matcha/n8n-nodes-magi25), [magi-2.5-comfyui](https://github.com/Anil-matcha/magi-2.5-comfyui).
 - [Spicy AI Video Generator API](https://github.com/Anil-matcha/Spicy-AI-Video-Generator-API) — compare relaxed-moderation video endpoints across Seedance, Wan and MiniMax H3.
 - [Awesome Uncensored AI Video Models](https://github.com/Anil-matcha/awesome-uncensored-ai-video-models) — source-tracked catalog of local and hosted uncensored and low-filter video models.
 - [Wan-3.0-Spicy-API](https://github.com/Anil-matcha/Wan-3.0-Spicy-API) — Python SDK for the Wan 3.0 Spicy video tier.
@@ -38,6 +40,10 @@ According to the [model card on Hugging Face](https://huggingface.co/sand-ai/MAG
 - published as **open weights** (the model card lists Apache 2.0; always read the license file before commercial use), roughly **307 GB** in total.
 
 Magi 2 is not [MAGI-1](https://github.com/SandAI-org/MAGI-1), Sand AI's earlier autoregressive chunk-by-chunk video model. Searches for "magi api" often return MAGI-1 results; the endpoints in this repo are for Magi 2.
+
+## Magi 2.5 API
+
+Magi 2.5 is Sand AI's newer video model: 1080p clips from 4 to 30 seconds with optional native audio, from text, a first and optional last frame, or references, plus video editing and extension. See [Magi 2.5 on MuAPI](https://muapi.ai/magi-2.5) and the [Magi-2.5-API](https://github.com/Anil-matcha/Magi-2.5-API) guide.
 
 ## Endpoint comparison
 
