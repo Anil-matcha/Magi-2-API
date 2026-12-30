@@ -6,6 +6,7 @@ An API guide and runnable examples for **Magi 2** (Sand AI's MAGI-2 Preview), th
 
 ## Related Projects
 
+- [Magi 2 API on Hugging Face](https://huggingface.co/Muapi/Magi-2-API) — model card, pricing and OpenAPI file
 - [MuAPI](https://muapi.ai) — Unified API for image, video, and audio generation across hundreds of AI models.
 - [Magi 2 on MuAPI](https://muapi.ai/magi-2) — Landing page for the Magi 2 API with the full endpoint catalog.
 - [magi-2-mcp](https://github.com/Anil-matcha/magi-2-mcp) — MCP server for Claude, Cursor and other assistants.
