@@ -4,6 +4,17 @@
 
 An API guide and runnable examples for **Magi 2** (Sand AI's MAGI-2 Preview), the open-weights audio-video generation model, called through [Muapi](https://muapi.ai). Compare the `magi-2-text-to-video`, `magi-2-image-to-video` and `magi-2-reference-to-video` endpoints, see the request and response schemas, and copy-paste cURL, Python and JavaScript examples. Includes an honest section on what "uncensored Magi 2" and "Magi 2 spicy" actually mean for open weights versus a hosted API. This guide covers Muapi endpoints only; it does not document Sand AI's own tooling.
 
+<!-- packages:start -->
+## 📦 Install
+
+| Model | Use | Install |
+| --- | --- | --- |
+| Magi 2 | JavaScript / TypeScript | [`npm install magi-2-api`](https://www.npmjs.com/package/magi-2-api) |
+| Magi 2 | n8n | community node [`n8n-nodes-magi-2-api`](https://www.npmjs.com/package/n8n-nodes-magi-2-api) |
+
+These call MuAPI's hosted API, which needs a [key](https://muapi.ai/access-keys); every run is billed.
+<!-- packages:end -->
+
 ## Related Projects
 
 - [Magi 2 API on Hugging Face](https://huggingface.co/Muapi/Magi-2-API) — model card, pricing and OpenAPI file
